@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\core\\GameLoop.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\core\\GameLoop.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/core/GameLoop.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/core/GameLoop.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\core\\StateMachine.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\core\\StateMachine.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/core/StateMachine.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/core/StateMachine.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\gameplay\\Food.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\gameplay\\Food.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/gameplay/Food.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/gameplay/Food.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\gameplay\\Snake.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\gameplay\\Snake.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/gameplay/Snake.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/gameplay/Snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\main.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\main.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/main.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\persistence\\SaveSystem.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\persistence\\SaveSystem.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/persistence/SaveSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/persistence/SaveSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\systems\\InputSystem.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\systems\\InputSystem.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/systems/InputSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/InputSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\systems\\RenderSystem.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\systems\\RenderSystem.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/systems/RenderSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/RenderSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/wen/Desktop/SnakeGamepro/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles\\SnakeGame.dir\\systems\\TimeSystem.cpp.obj -c C:\\Users\\wen\\Desktop\\SnakeGamepro\\systems\\TimeSystem.cpp",
+  "file": "C:/Users/wen/Desktop/SnakeGamepro/systems/TimeSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/TimeSystem.cpp.obj"
+}
+]
